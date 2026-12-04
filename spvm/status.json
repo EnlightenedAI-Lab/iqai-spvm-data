@@ -4,42 +4,42 @@
   "dataset": "Actes criminels",
   "sourceUrl": "https://donnees.montreal.ca/dataset/5829b5b0-ea6f-476f-be94-bc2b8797769a/resource/c6f482bf-bf0f-4960-8b2f-9982c211addd/download/actes-criminels.csv",
   "license": "CC BY 4.0",
-  "pipelineUpdatedAt": "2026-12-03T15:04:32.915Z",
-  "todayMontreal": "2026-12-03",
-  "windowStart": "2026-09-05",
-  "windowEnd": "2026-12-03",
+  "pipelineUpdatedAt": "2026-12-04T20:52:03.307Z",
+  "todayMontreal": "2026-12-04",
+  "windowStart": "2026-09-06",
+  "windowEnd": "2026-12-04",
   "windowDays": 90,
-  "latestCrimeDate": "2026-11-30",
-  "sourceLagDays": 3,
-  "sourceRows": 366734,
-  "windowRecords": 6874,
-  "mappedRecords": 5658,
+  "latestCrimeDate": "2026-12-02",
+  "sourceLagDays": 2,
+  "sourceRows": 366903,
+  "windowRecords": 6954,
+  "mappedRecords": 5738,
   "unmappedRecords": 1121,
   "duplicateRecords": 95,
   "categories": [
     {
       "category": "Vol dans / sur véhicule à moteur",
-      "count": 1670
+      "count": 1698
     },
     {
       "category": "Introduction",
-      "count": 1305
+      "count": 1323
     },
     {
       "category": "Méfait",
-      "count": 1277
+      "count": 1293
     },
     {
       "category": "Vol de véhicule à moteur",
-      "count": 990
+      "count": 996
     },
     {
       "category": "Vols qualifiés",
-      "count": 415
+      "count": 426
     },
     {
       "category": "Infractions entrainant la mort",
-      "count": 1
+      "count": 2
     }
   ],
   "spatialPrecision": "Privacy-obfuscated intersection",
